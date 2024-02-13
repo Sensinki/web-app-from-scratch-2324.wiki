@@ -11,7 +11,7 @@
 ## Configuration
 * [Version Control 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Version-Control-%F0%9F%95%B9%EF%B8%8F)
 * [Text Editor 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Text-Editor-%F0%9F%95%B9%EF%B8%8F)
-* [Command Line 🕹️]()
+* [Command Line 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Command-Line-%F0%9F%95%B9%EF%B8%8F)
 * [Coding Standards 🕹️]()
 * [Extensions 🕹️]()
 
