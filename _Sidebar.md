@@ -22,4 +22,4 @@
 * [JSON file 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JSON-file-%F0%9F%92%BB)
 * [Responsive 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Responsive-%F0%9F%92%BB)
 
-## [Resources 🎓]()
+## [Resources 🎓](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Resources-%F0%9F%8E%93)
