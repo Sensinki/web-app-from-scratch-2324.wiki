@@ -20,6 +20,6 @@
 * [JavaScript 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JavaScript-%F0%9F%92%BB)
 * [Web API 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Web-API-%F0%9F%92%BB)
 * [JSON file 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JSON-file-%F0%9F%92%BB)
-* [Responsive 💻]()
+* [Responsive 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Responsive-%F0%9F%92%BB)
 
 ## [Resources 🎓]()
