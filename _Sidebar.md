@@ -9,7 +9,7 @@
 * [Interface ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Interface-%E2%9C%A8)
 
 ## Configuration
-* [Version Control 🕹️]()
+* [Version Control 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Version-Control-%F0%9F%95%B9%EF%B8%8F)
 * [Text Editor 🕹️]()
 * [Command Line 🕹️]()
 * [Coding Standards 🕹️]()
