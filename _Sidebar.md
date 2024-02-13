@@ -16,7 +16,7 @@
 * [Extensions 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Extensions-%F0%9F%95%B9%EF%B8%8F)
 
 ## Front-end
-* [Progressive Enhancement 💻]()
+* [Progressive Enhancement 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Progressive-Enhancement-%F0%9F%92%BB)
 * [JavaScript 💻]()
 * [Web API 💻]()
 * [JSON file 💻]()
