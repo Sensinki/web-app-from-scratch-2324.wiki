@@ -22,4 +22,4 @@
 * [JSON file 💻]()
 * [Responsive 💻]()
 
-* [Resources 🎓]()
+## [Resources 🎓]()
