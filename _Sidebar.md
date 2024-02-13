@@ -3,7 +3,7 @@
 ## Concept 
 * [Idea Generation ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Idea-Generation-%E2%9C%A8)
 * [Concept ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Concept-%E2%9C%A8)
-* [Inspiration ✨]()
+* [Inspiration ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Inspiration-%E2%9C%A8)
 * [Requirements ✨]()
 * [Design & Styling ✨]()
 * [Interface ✨]()
