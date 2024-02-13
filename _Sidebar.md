@@ -13,7 +13,7 @@
 * [Text Editor 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Text-Editor-%F0%9F%95%B9%EF%B8%8F)
 * [Command Line 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Command-Line-%F0%9F%95%B9%EF%B8%8F)
 * [Coding Standards 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Coding-Standards-%F0%9F%95%B9%EF%B8%8F)
-* [Extensions 🕹️]()
+* [Extensions 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Extensions-%F0%9F%95%B9%EF%B8%8F)
 
 ## Front-end
 * [Progressive Enhancement 💻]()
