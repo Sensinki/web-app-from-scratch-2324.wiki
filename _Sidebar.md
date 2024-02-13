@@ -17,7 +17,7 @@
 
 ## Front-end
 * [Progressive Enhancement 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Progressive-Enhancement-%F0%9F%92%BB)
-* [JavaScript 💻]()
+* [JavaScript 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JavaScript-%F0%9F%92%BB)
 * [Web API 💻]()
 * [JSON file 💻]()
 * [Responsive 💻]()
