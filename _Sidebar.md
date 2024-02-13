@@ -1,7 +1,7 @@
 ## [Home 🏠](https://github.com/Sensinki/web-app-from-scratch-2324/wiki)
 
 ## Concept 
-* [Idea Generation ✨]()
+* [Idea Generation ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Idea-Generation-%E2%9C%A8)
 * [Concept ✨]()
 * [Inspiration ✨]()
 * [Requirements ✨]()
