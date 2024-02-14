@@ -1,9 +1,9 @@
 A text editor is a sort of computer application that allows you to edit text.cThere are different types of text editors. I am recently using Visual Studio Code. 
 
-## Visual Studio Code
+# Visual Studio Code
 ![vs code](https://pbs.twimg.com/media/FCJ3c67VkAAJfiV?format=jpg&name=large)
 
-### Extensions
+## Extensions
 
 **Prettier:** Prettier is a formatter, this makes sure the code is consistent and clear.
 
