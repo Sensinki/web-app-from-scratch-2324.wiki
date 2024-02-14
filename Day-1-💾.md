@@ -1,4 +1,4 @@
-Day 1 💾 (5 feb 2024)
+## Day 1 💾 (5 feb 2024)
 
 On the first day of the project, we first learned what we were going to do in this course and I tried to find ideas and decide to the concept.
 
