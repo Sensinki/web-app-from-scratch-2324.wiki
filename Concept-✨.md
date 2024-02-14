@@ -1,1 +1,3 @@
-My concept is a portfolio website..
+My concept is a portfolio website. I tried to figure out what I wanted to create by making sketch notes. As I put down on paper the basic things that needed to happen, I started to came up with ideas about what kind of site I wanted to create. I drew these in the space just below the image to create a mini template for the site. You can find my portfolio structure below:
+
+![portfolio structure](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/portfolio-structure.jpeg)
