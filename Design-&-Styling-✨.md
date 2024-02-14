@@ -15,6 +15,16 @@ The reason I chose the following color palette among all the color palettes is t
 
 ![colors](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/colors.png)
 
+After determining which color palette to choose, I started experimenting:
+
+![1](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/1.png)
+![2](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/2.png)
+![3](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/3.png)
+![4](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/4.png)
+![5](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/5.png)
+![6](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/6.png)
+![7](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/7.png)
+
 # Fonts 
 I did a deep search on Google Fonts for fonts, I needed a font with a bit more rounded corners and not too precise lines to be fashionable. After my research I decided to use the following font:
 
