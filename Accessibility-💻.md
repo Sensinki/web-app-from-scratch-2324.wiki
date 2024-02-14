@@ -5,6 +5,7 @@ I used a screen reader to check the accessibility of my website.
 * You can go through the entire website using Tab,
 * All the links are functional,
 * After testing the accessibility with a user, I received the feedback that the forms didn't get read correctly. I added aria-label for reading out the function of each input field inside the form.
+![image](https://github.com/Sensinki/web-app-from-scratch-2324/assets/107122047/79c137e9-ae1b-43a7-afec-ec7c654810b3)
 
 ## Color blind emulators
 
