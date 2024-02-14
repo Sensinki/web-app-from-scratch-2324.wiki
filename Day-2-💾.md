@@ -1,4 +1,4 @@
-# Day 2 💾 (6 feb 2024)
+## Day 2 💾 (6 feb 2024)
 - Building HTML
 - Process report template 
 
