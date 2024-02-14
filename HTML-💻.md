@@ -48,7 +48,7 @@ In the first section I gave a little information about myself and used a mini av
 </section>
 ```
 
-In this section
+In this section I put a paragraph that summerizes who I am as a designer. I put a photo of myself next to the text.
 ```html
 <section id="about">
      <article>
@@ -61,7 +61,7 @@ In this section
 
 ```
 
-In this section
+In this section I added a random activity generator using a web API.
 ```html
 <section id="learn">
      <h1>Random Activity Generator</h1>
@@ -71,7 +71,7 @@ In this section
 ```
 
 
-In this section
+In this section I added a grid of the programs, code languages and tools that I have in my skillset.
 ```html
 <section id="skills">
     <h1>Skills & Abilities</h1>
@@ -91,7 +91,7 @@ In this section
 </section>
 ```
 
-In this section
+In this section I added a form that the visitors can use to contact me. If the visitor submits the form, it gets e-mailed to me.
 ```html
 <section id="contact">
     <h1>Get In Touch</h1>
