@@ -13,12 +13,12 @@ I wanted to have meaningful names as file names and as variable/property names. 
 
 ![variables](#)
 
-CSS resetting
+# CSS resetting
 I apply some standart things like padding, margin and fonts...
 
 ![resetting](#)
 
-Root CSS
+# Root CSS
 I also used root for easier and structured work. That made my work more consistent.
 
 ![root](#)
