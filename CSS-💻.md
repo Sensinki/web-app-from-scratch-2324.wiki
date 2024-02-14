@@ -1,12 +1,12 @@
 This is my css ....
 
 
-I started with importing fonts 
+I started my CSS with importing fonts, and to keep it tidy, I kept the lines concerning the fonts at the top. 
 ```css
 @import url("https://fonts.googleapis.com/css2?family=Honk&family=VT323&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Stylish&display=swap");
 ```
-
+This is CSS code to reset the default margin and padding values.
 ```css
 *,
 *::after,
@@ -23,7 +23,7 @@ a {
     cursor: pointer;
 }
 ```
-
+This is the root code that helps me call up recurring colors and gradients without having to write the Hex or RGB code every time.
 ```css
 /* CUSTOM PROPERTIES */
 :root {
@@ -61,3 +61,75 @@ a {
     --input-pink: #ffd7d7;
 }
 ```
+This is root code to add a dark mode for the users that prefer to use it. 
+```css
+/* dark mode /
+@media (prefers-color-scheme: dark) {
+    :root {
+        / color */
+        --light-ten: #f0e1dc;
+        --ten: #d9c0b9;
+        --magenta: #926f89;
+        --blue: #5670a3;
+        --dark-blue: #181d45;
+        --purple: #572c4f;
+
+        --gradient-lig-ten: linear-gradient(180deg, rgb(41, 49, 108, 1) 0%, rgba(87, 44, 79, 1) 100%);
+        --gradient-ten-mag: linear-gradient(180deg, rgba(87, 44, 79, 1) 0%, rgb(189, 100, 125) 100%);
+        --gradient-mag-blu: linear-gradient(180deg, rgb(189, 100, 125) 0%, rgb(227, 162, 145) 100%);
+        --gradient-blu-dar: linear-gradient(180deg, rgb(227, 162, 145) 0%, rgb(240, 201, 188) 100%);
+        --gradient-mag-dar: linear-gradient(180deg, rgb(240, 201, 188) 0%, rgba(223, 141, 158, 1) 100%);
+    }
+}
+```
+This is an accessibility option that I added for users that don't want animations on the website.
+```css
+/* no animation in reduced mode */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+}
+```
+This code is for making the website responsive. There are three @media versions, one for small screens, one for medium sized screens, and the third one for the bigger screens.
+```css
+@media (min-width: 1em) {
+...
+}
+
+@media (min-width: 38em) {
+...
+}
+
+@media (min-width: 57em) {
+...
+}
+
+```
+This code is for styling the submit button, including background color, border radius, font size, hover and click.
+```css
+input[type="submit"] {
+        background-color: var(--blue);
+        border-radius: 12px;
+        border: 0;
+        box-sizing: border-box;
+        color: var(--input-pink);
+        cursor: pointer;
+        font-size: 18px;
+        height: 50px;
+        outline: 0;
+        text-align: center;
+        width: 100%;
+        max-width: 17.5em;
+    }
+
+    input[type="submit"]:hover {
+        background-color: var(--input-pink);
+        color: var(--blue);
+    }
+
+    input[type="submit"]:active {
+        background-color: var(--purple);
+        transform: translateY(0.2em);
+        transition-duration: 0.2s;
+    }
