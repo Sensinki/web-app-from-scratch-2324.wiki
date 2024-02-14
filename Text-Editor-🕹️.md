@@ -1,4 +1,4 @@
-A text editor is a sort of computer application that allows you to edit text.cThere are different types of text editors. I am recently using Visual Studio Code. 
+A text editor is a sort of computer application that allows you to edit text. There are different types of text editors. I have recently been using Visual Studio Code. 
 
 # Visual Studio Code
 ![vs code](https://pbs.twimg.com/media/FCJ3c67VkAAJfiV?format=jpg&name=large)
