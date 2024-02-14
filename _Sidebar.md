@@ -19,4 +19,16 @@
 * [JSON file 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JSON-file-%F0%9F%92%BB)
 * [Responsive 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Responsive-%F0%9F%92%BB)
 
+## [Daily Process]()
+* [Day 1 💾]()
+* [Day 2 💾]()
+* [Day 3 💾]()
+* [Day 4 💾]()
+* [Day 5 💾]()
+* [Day 6 💾]()
+* [Day 7 💾]()
+* [Day 8 💾]()
+* [Day 9 💾]()
+* [Day 10 💾]()
+
 ## [Resources 🎓](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Resources-%F0%9F%8E%93)
