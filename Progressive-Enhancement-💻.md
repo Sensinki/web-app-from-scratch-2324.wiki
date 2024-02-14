@@ -13,4 +13,10 @@ Why to use?
 When I turn off javascript, all functions except web api elements work and there is no problem with css. 
 Likewise, when I turn off css, even though it looks ugly in terms of design, it performs html functions as it should.
 
+### No css
 https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/html-progressive.png
+
+### No javascript
+https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/no-js.png
+
+
