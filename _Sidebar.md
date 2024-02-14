@@ -12,9 +12,12 @@
 * [Text Editor 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Text-Editor-%F0%9F%95%B9%EF%B8%8F)
 * [Coding Standards 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Coding-Standards-%F0%9F%95%B9%EF%B8%8F)
 
+
 ## Front-end
-* [Progressive Enhancement 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Progressive-Enhancement-%F0%9F%92%BB)
+* [HTML 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/HTML-%F0%9F%92%BB)
+* [CSS 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/CSS-%F0%9F%92%BB)
 * [JavaScript 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JavaScript-%F0%9F%92%BB)
+* [Progressive Enhancement 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Progressive-Enhancement-%F0%9F%92%BB)
 * [Web API 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Web-API-%F0%9F%92%BB)
 * [JSON file 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JSON-file-%F0%9F%92%BB)
 * [Responsive 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Responsive-%F0%9F%92%BB)
