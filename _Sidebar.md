@@ -1,6 +1,6 @@
 ## [Home 🏠](https://github.com/Sensinki/web-app-from-scratch-2324/wiki)
 
-## Concept 
+## [Concept ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Concept-%E2%9C%A8)
 * [Idea Generation ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Idea-Generation-%E2%9C%A8)
 * [Concept ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Concept-%E2%9C%A8)
 * [Requirements ✨](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Requirements-%E2%9C%A8)
@@ -24,11 +24,11 @@
 * [Day 2 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-2-%F0%9F%92%BE)
 * [Day 3 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-3-%F0%9F%92%BE)
 * [Day 4 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-4-%F0%9F%92%BE)
-* [Day 5 💾]()
-* [Day 6 💾]()
-* [Day 7 💾]()
-* [Day 8 💾]()
-* [Day 9 💾]()
-* [Day 10 💾]()
+* [Day 5 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-5-%F0%9F%92%BE)
+* [Day 6 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-6-%F0%9F%92%BE)
+* [Day 7 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-7-%F0%9F%92%BE)
+* [Day 8 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-8-%F0%9F%92%BE)
+* [Day 9 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-9-%F0%9F%92%BE)
+* [Day 10 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-10-%F0%9F%92%BE)
 
 ## [Resources 🎓](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Resources-%F0%9F%8E%93)
