@@ -11,7 +11,6 @@
 * [Version Control 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Version-Control-%F0%9F%95%B9%EF%B8%8F)
 * [Text Editor 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Text-Editor-%F0%9F%95%B9%EF%B8%8F)
 * [Coding Standards 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Coding-Standards-%F0%9F%95%B9%EF%B8%8F)
-* [Extensions 🕹️](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Extensions-%F0%9F%95%B9%EF%B8%8F)
 
 ## Front-end
 * [Progressive Enhancement 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Progressive-Enhancement-%F0%9F%92%BB)
