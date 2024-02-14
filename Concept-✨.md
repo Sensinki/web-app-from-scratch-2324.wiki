@@ -3,4 +3,4 @@ My concept is a portfolio website. I tried to figure out what I wanted to create
 ![portfolio structure](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/portfolio-structure.jpeg)
 
 
-My first idea was to include my works in this portfolio, but because we were short on time and also because we needed to add the web api to our site, something I had struggled with before. Later in the idea phase, I changed the projects page to my new API page. 
+My first idea was to include my works in this portfolio, but I wasn't able to because we were short on time and because we needed to add the web api to our site, something I had struggled with before. Later in the idea phase, I changed the projects page to my new API page.
