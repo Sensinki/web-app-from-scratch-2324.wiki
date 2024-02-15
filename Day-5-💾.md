@@ -1,4 +1,4 @@
-# Day 5 💾
+## Day 5 💾 (9 feb 2024)
 Today I'm deep in css codes.
 
 ### [Font](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/CSS-%F0%9F%92%BB)
