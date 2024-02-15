@@ -23,7 +23,7 @@
 * [Accessibility 💻](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Accessibility-%F0%9F%92%BB)
 
 
-## [Daily Process]()
+## [Daily Process](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Daily-Process-%F0%9F%92%BE)
 * [Day 1 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-1-%F0%9F%92%BE)
 * [Day 2 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-2-%F0%9F%92%BE)
 * [Day 3 💾](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/Day-3-%F0%9F%92%BE)
