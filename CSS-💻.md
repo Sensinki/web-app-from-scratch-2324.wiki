@@ -1,11 +1,12 @@
 This is my css ....
 
-
+### Fonts 
 I started my CSS with importing fonts, and to keep it tidy, I kept the lines concerning the fonts at the top. 
 ```css
 @import url("https://fonts.googleapis.com/css2?family=Honk&family=VT323&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Stylish&display=swap");
 ```
+### Resetting CSS
 This is CSS code to reset the default margin and padding values.
 ```css
 *,
@@ -23,9 +24,9 @@ a {
     cursor: pointer;
 }
 ```
+### Custom Properties
 This is the root code that helps me call up recurring colors and gradients without having to write the Hex or RGB code every time.
 ```css
-/* CUSTOM PROPERTIES */
 :root {
     /* color */
     --color-black: #111;
@@ -61,6 +62,7 @@ This is the root code that helps me call up recurring colors and gradients witho
     --input-pink: #ffd7d7;
 }
 ```
+### Accessible
 This is root code to add a dark mode for the users that prefer to use it. 
 ```css
 /* dark mode /
@@ -91,6 +93,7 @@ This is an accessibility option that I added for users that don't want animation
     }
 }
 ```
+### Responsive
 This code is for making the website responsive. There are three @media versions, one for small screens, one for medium sized screens, and the third one for the bigger screens.
 ```css
 @media (min-width: 1em) {
@@ -106,9 +109,10 @@ This code is for making the website responsive. There are three @media versions,
 }
 
 ```
+### States
 This code is for styling the submit button, including background color, border radius, font size, hover and click.
 ```css
-input[type="submit"] {
+    input[type="submit"] {
         background-color: var(--blue);
         border-radius: 12px;
         border: 0;
@@ -133,3 +137,71 @@ input[type="submit"] {
         transform: translateY(0.2em);
         transition-duration: 0.2s;
     }
+```
+
+
+
+### Loading
+```css
+    main > section:nth-of-type(4) p {
+        padding-top: 1em;
+        font-size: 3em;
+
+        text-align: center;
+        color: var(--color-white);
+    }
+
+    main > section:nth-of-type(4) p span {
+        display: inline-block;
+        animation: bounce 1.5s infinite ease-in-out;
+    }
+
+    main > section:nth-of-type(4) p span:nth-of-type(2) {
+        animation-delay: 0.1s;
+    }
+
+    main > section:nth-of-type(4) p span:nth-of-type(3) {
+        animation-delay: 0.2s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(4) {
+        animation-delay: 0.3s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(5) {
+        animation-delay: 0.4s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(6) {
+        animation-delay: 0.5s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(7) {
+        animation-delay: 0.6s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(8) {
+        animation-delay: 0.7s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(9) {
+        animation-delay: 0.8s;
+    }
+    main > section:nth-of-type(4) p span:nth-of-type(10) {
+        animation-delay: 0.9s;
+    }
+```
+
+I made a keyframe animation for loading effect.
+
+```css
+@keyframes bounce {
+    0% {
+        transform: none;
+    }
+    50% {
+        transform: translateY(-0.5em);
+    }
+    70% {
+        transform: rotate(360deg);
+    }
+    100% {
+        transform: none;
+    }
+}
+
+```
