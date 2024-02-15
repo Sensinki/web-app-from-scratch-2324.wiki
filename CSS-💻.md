@@ -205,3 +205,129 @@ I made a keyframe animation for loading effect.
 }
 
 ```
+
+### Hamburger Menu 
+
+I used the following codes for the opening and general style of the header. These codes are the codes on the smallest screen, a few details were coded differently on the big screen.
+
+```css 
+header {
+        /* display */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        /* position */
+        position: fixed;
+        top: 0;
+        z-index: 1;
+        padding: 0 2em;
+
+        /* color */
+        backdrop-filter: blur(1em);
+        background: var(--header-background);
+        box-shadow: 0px 0px 10px 1px var(--tra-ten);
+
+        /* sizes */
+        width: 100%;
+        height: 5em;
+    }
+
+    /* Resource: https://codepen.io/shooft/pen/MWZYoqa */
+    header a {
+        /* position */
+        padding: 0.5em 0;
+    }
+
+    header button {
+        /* position */
+        padding: 0.5em;
+
+        /* color */
+        background-color: transparent;
+
+        /* border */
+        border: none;
+        border-radius: 0.5em;
+    }
+
+    header button img {
+        /* sizes */
+        height: 1.5em;
+    }
+
+    nav button {
+        /* position */
+        justify-self: end;
+    }
+
+    nav {
+        /* display */
+        display: grid;
+        align-content: start;
+        gap: 1em;
+
+        /* position */
+        padding: 2em;
+        position: fixed;
+        left: 60vw;
+        right: 0;
+        top: 0;
+        bottom: 50%;
+        z-index: 10;
+
+        /* color */
+        background-color: var(--tra-dark-blue);
+        backdrop-filter: invert(100%);
+
+        /* sizes */
+        height: 27em;
+
+        /* animation */
+        transform: translateX(100%);
+        transition: transform 1s;
+    }
+
+    nav.showMenu {
+        /* sizes */
+        height: 27em;
+
+        /* color */
+        backdrop-filter: invert(100%);
+        background-color: var(--tra-purple);
+        box-shadow: -3px 3px 5px 0px rgba(226, 216, 248, 0.75);
+
+        /* animation */
+        transform: translateX(0);
+    }
+
+    nav ul {
+        /* display */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav ul li:hover a {
+        /* color */
+        color: var(--dark-blue);
+
+        /* animation */
+        transform: scale(1.125);
+    }
+
+    nav a {
+        /* display */
+        display: flex;
+        align-items: center;
+
+        /* border */
+        border-bottom: solid 1px var(--dark-blue);
+    }
+
+    nav a:hover {
+        /* text */
+        font-weight: bold;
+    }
+```
