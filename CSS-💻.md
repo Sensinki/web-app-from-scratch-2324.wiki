@@ -206,6 +206,73 @@ I made a keyframe animation for loading effect.
 
 ```
 
+### Typewriter effect 
+
+```css
+/* TYPING EFFECT */
+    /* Resource: https://medium.com/@valentyn.vasylenko/typewriter-effect-with-alternating-text-in-pure-css3-72cf0c7e6c5 */
+    main > section:nth-of-type(1) p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.2em;
+    }
+    .typing-1 {
+        animation: typing-text1;
+    }
+    .typing-2 {
+        animation: typing-text2;
+    }
+    .typing-1,
+    .typing-2 {
+        overflow: hidden;
+        white-space: nowrap;
+        display: inline-block;
+        position: relative;
+        animation-duration: 10s;
+        animation-timing-function: steps(25, end);
+        animation-iteration-count: infinite;
+    }
+    .typing-1::after,
+    .typing-2::after {
+        content: "|";
+        position: absolute;
+        right: 0;
+        animation: caret infinite;
+        animation-duration: 1s;
+        animation-timing-function: steps(1, end);
+    }
+```
+
+Animations with keyframes 
+```css
+/* TYPING EFFECT */
+@keyframes typing-text1 {
+    0%,
+    50%,
+    100% {
+        width: 0;
+    }
+    10%,
+    40% {
+        width: 7.5em;
+    }
+}
+
+@keyframes typing-text2 {
+    0%,
+    50%,
+    100% {
+        width: 0;
+    }
+
+    60%,
+    90% {
+        width: 6em;
+    }
+}
+```
+
 ### Hamburger Menu 
 
 I used the following codes for the opening and general style of the header. These codes are the codes on the smallest screen, a few details were coded differently on the big screen.
