@@ -1,26 +1,6 @@
-# Day 6 💾 (10 feb 2024)
+## Day 6 💾 (10 feb 2024)
 
-# Loading animation
-description
+#### [Loading animation](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/CSS-%F0%9F%92%BB#loading)
 
-![loading]()
-# Section 1
-description
-
-![loading]()
-
-# Section 2
-description
-
-![loading]()
-
-# Section 3
-description
-
-![loading]()
-
-# Section 4
-description
-
-![loading]()
+#### CSS of section 1, 2, 3, 4 
 
