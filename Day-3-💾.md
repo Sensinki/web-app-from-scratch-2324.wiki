@@ -5,5 +5,5 @@
 ### Deployment of the website
 For the deployment, with the help of our teachers, we made our site open to everyone. I was surprised and delighted by the ease of GitHub.
 
-### [Hamburger menu styling](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/JavaScript-%F0%9F%92%BB)
+### [Hamburger menu styling](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/CSS-%F0%9F%92%BB#hamburger-menu)
 ### [CSS in general](https://github.com/Sensinki/web-app-from-scratch-2324/wiki/CSS-%F0%9F%92%BB)
