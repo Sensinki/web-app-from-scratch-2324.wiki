@@ -1,4 +1,4 @@
-# Day 3 💾
+## Day 3 💾 (7 feb 2024)
 ### File structure
 ![file structure](![design](https://github.com/Sensinki/web-app-from-scratch-2324/blob/main/docs/assets/images/wiki-images/file-structure.png)
 ### Deployment of the website
