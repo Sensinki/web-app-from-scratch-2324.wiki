@@ -1,5 +1,6 @@
 For a long time I was having difficulty understanding json files and therefore api's. Thanks to this event I understood the real inner side of API's and how they work. Here is my skills.json. I gave each skill a title and a image.
 
+```json
 {
     "html": {
         "title": "HTML",
@@ -70,9 +71,11 @@ For a long time I was having difficulty understanding json files and therefore a
         "image": "https://raw.githubusercontent.com/Sensinki/web-app-from-scratch-2324/main/docs/assets/images/excel.png"  
     }
 }
+```
 
 With the following javascript code I first fetch the json file. Then I make the elements and specify which html element the elements should be in.
 
+```JS
 const skillsApi = async () => {
     const skillGithubUrl = "https://raw.githubusercontent.com/Sensinki/web-app-from-scratch-2324/main/docs/assets/script/skills.json";
 
@@ -108,3 +111,4 @@ const skillsApi = async () => {
     }
 };
 skillsApi();
+```
